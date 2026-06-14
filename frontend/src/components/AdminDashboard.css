@@ -1,0 +1,89 @@
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- REMOVED .back-btn.top-btn STYLES --- */
+
+.admin-dashboard h1 {
+  font-size: 2.5em;
+  color: #343a40;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 15px;
+  text-align: center;
+}
+
+.admin-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.admin-tabs button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  background-color: #e9ecef;
+  color: #495057;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.admin-tabs button:hover {
+  background-color: #dee2e6;
+  transform: translateY(-2px);
+}
+
+.admin-tabs button.active {
+  background-color: #007bff;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.admin-tabs button.active:hover {
+  background-color: #0056b3;
+}
+
+.admin-content {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.admin-unauthorized {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 30px;
+  background-color: #ffe0e0;
+  border: 1px solid #ffb3b3;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-unauthorized h2 {
+  color: #dc3545;
+  margin-bottom: 15px;
+}
+
+.admin-unauthorized p {
+  color: #6c757d;
+  font-size: 1.1em;
+}

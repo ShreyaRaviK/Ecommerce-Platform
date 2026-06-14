@@ -1,0 +1,67 @@
+.logout-btn {
+  margin-left: 10px;
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0B1462;
+  padding: 0px 20px; /* keeps navbar height fixed */
+  color: rgb(255, 255, 255);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers logo horizontally */
+}
+
+/* --- Remove underline from "IntelliCart" --- */
+.logo a {
+  text-decoration: none;
+  color: white;
+  line-height: 0;
+}
+
+.logo a:hover {
+  text-decoration: none;
+}
+
+.search {
+  width: 40%;
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+a {
+  color: white !important;
+}
+
+/* --- BIGGER LOGO IMAGE --- */
+.logo-image {
+  height: 120px;         /* larger base height */
+  width: auto;
+  display: block;
+  transform: scale(1.8); /* visually magnifies logo */
+  margin-top: -35px;     /* prevents navbar height increase */
+  margin-bottom: -35px;
+  padding-left: 30px;
+  padding-top: 10px;   /* Added padding */
+}

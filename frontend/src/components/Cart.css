@@ -1,0 +1,63 @@
+.cart-page {
+  padding: 20px;
+  max-width: 900px;
+  margin: 40px auto; /* Changed */
+  background-color: #f8f9fa; /* Added */
+  border-radius: 8px; /* Added */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Added */
+  text-align: center; /* Added to center h1/empty message */
+}
+
+/* Added for consistent header */
+.cart-page h1 {
+  font-size: 2.2em;
+  color: #343a40;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff; /* Added to make table stand out */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Added shadow */
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table th {
+  background: #f4f4f4;
+}
+
+.cart-table select {
+  padding: 4px;
+}
+
+.cart-table button {
+  padding: 6px 12px;
+  background: #ff9900;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Updated message to match error style from Orders.css */
+.msg {
+  padding: 10px 20px;
+  margin: 20px auto;
+  border-radius: 5px;
+  font-size: 1.1em;
+  color: #fff;
+  background-color: #dc3545; /* Red for error messages */
+  max-width: 500px;
+}

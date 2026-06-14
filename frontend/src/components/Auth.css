@@ -1,0 +1,44 @@
+.auth-container {
+  background: white;
+  padding: 30px;
+  margin: 50px auto;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+}
+.auth-container input {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.auth-container button {
+  padding: 10px;
+  background: #232f3e;
+  color: white;
+  border: none;
+  margin-top: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.auth-container button.link {
+  background: none;
+  color: #0073e6;
+  text-decoration: underline;
+  cursor: pointer;
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.error {
+  color: red;
+  font-size: 14px;
+}

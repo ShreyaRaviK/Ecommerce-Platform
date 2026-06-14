@@ -1,0 +1,51 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Add the hover effect here */
+.card:hover {
+  transform: translateY(-5px); /* Lifts the card */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Stronger shadow */
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.card.expanded {
+  width: 250px;
+  background: #fafafa;
+}
+.details {
+  margin-top: 10px;
+}
+.details .desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+.card button {
+  background: #ff9900;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Numans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.card button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

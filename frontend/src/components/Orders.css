@@ -1,0 +1,124 @@
+.orders-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.orders-page h1 {
+  font-size: 2.2em;
+  color: #343a40;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.orders-page .msg {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-size: 1.1em;
+  color: #fff;
+  background-color: #28a745; /* Success message */
+}
+
+.orders-page .msg.error {
+  background-color: #dc3545; /* Error message */
+}
+
+.order-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-card {
+  display: flex;
+  /* Removed 'align-items: center' since the image is gone, 
+     but keeping 'gap: 20px' to maintain spacing if more elements are added */
+  gap: 20px; 
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+}
+
+.order-card.delivered {
+  border-left: 5px solid #28a745; /* Green for delivered */
+  opacity: 0.9;
+}
+
+.order-card.processing {
+  border-left: 5px solid #ffc107; /* Yellow for processing */
+}
+
+/* --- Removed the .order-card img block --- */
+
+.order-info {
+  text-align: left;
+  flex-grow: 1;
+}
+
+.order-info h3 {
+  font-size: 1.3em;
+  color: #007bff;
+  margin-bottom: 5px;
+}
+
+.order-info p {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 3px;
+}
+
+.order-info .status {
+  font-weight: bold;
+  color: #333;
+  margin-top: 10px;
+}
+
+.order-info .status strong {
+  color: #007bff;
+}
+
+.order-card.delivered .status {
+  color: #28a745; /* Darker green for delivered status text */
+}
+
+.order-card.processing .status {
+  color: #ffc107; /* Darker yellow for processing status text */
+}
+
+.orders-container {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+  max-width: 800px;
+  margin: 30px auto;
+  position: relative;
+}
+
+/* Title stays centered */
+.orders-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.orders-content {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+}

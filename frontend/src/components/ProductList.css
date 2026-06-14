@@ -1,0 +1,7 @@
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  /* This line centers your product cards */
+  justify-content: center;
+}

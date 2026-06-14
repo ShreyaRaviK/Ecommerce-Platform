@@ -1,0 +1,126 @@
+.about-page {
+  padding: 20px;
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.about-page h1 {
+  font-size: 2.2em;
+  color: #343a40;
+  margin-bottom: 30px;
+  border-bottom: 2px solid transparent; 
+  padding-bottom: 10px;
+  display: inline-block;
+  transition: border-color 0.3s ease;
+}
+
+.about-page h1:hover {
+  border-bottom-color: #007bff; 
+}
+
+.about-page p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left; 
+}
+
+.mission-statement {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #666;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 85%;
+  margin: 15px auto 30px auto;
+}
+
+
+/* --- TEAM STYLES --- */
+
+.team-section {
+  margin-top: 50px; 
+}
+
+.team-heading {
+  font-size: 1.8em;
+  color: #343a40;
+  margin-bottom: 30px;
+  text-align: center;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 10px;
+  display: inline-block;
+  transition: border-color 0.3s ease;
+}
+
+.team-heading:hover {
+  border-bottom-color: #007bff; 
+}
+
+.team-members {
+  display: flex;
+  justify-content: space-around; 
+  align-items: flex-start;
+  flex-wrap: wrap; 
+}
+
+.team-member {
+  text-align: center;
+  flex-basis: 200px; 
+  margin: 15px;
+}
+
+.profile-icon {
+  /* 1. Made icon smaller */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; 
+  background-color: #e0e0e0;
+  margin: 0 auto 15px auto; 
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-icon::before {
+  content: '';
+  position: absolute;
+  /* 2. Scaled silhouette head */
+  top: 8px; /* Adjusted from 12px */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px; /* Adjusted from 18px */
+  height: 12px; /* Adjusted from 18px */
+  border-radius: 50%;
+  background-color: #aaa;
+}
+
+.profile-icon::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  /* 3. Scaled silhouette body */
+  width: 24px; /* Adjusted from 36px */
+  height: 16px; /* Adjusted from 24px */
+  border-top-left-radius: 12px; /* Adjusted from 18px */
+  border-top-right-radius: 12px; /* Adjusted from 18px */
+  background-color: #aaa;
+}
+
+.member-name {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #444;
+  margin: 0;
+}
+
+.member-reg-num {
+  font-size: 0.9em;
+  color: #777; 
+  margin-top: 5px; 
+}

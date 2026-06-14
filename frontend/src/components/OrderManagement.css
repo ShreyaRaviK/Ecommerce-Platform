@@ -1,0 +1,64 @@
+.order-management {
+  padding: 20px;
+}
+
+.order-management h2 {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.order-management .msg {
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.order-list-admin {
+  width: 100%;
+  overflow-x: auto; /* For responsive table on smaller screens */
+}
+
+.order-list-admin table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px; /* Ensure table doesn't get too cramped */
+}
+
+.order-list-admin th,
+.order-list-admin td {
+  border: 1px solid #dee2e6;
+  padding: 12px 15px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.order-list-admin th {
+  background-color: #e9ecef;
+  font-weight: bold;
+  color: #495057;
+}
+
+.order-list-admin tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.order-list-admin tr.processing {
+  border-left: 4px solid #ffc107;
+}
+
+.order-list-admin tr.delivered {
+  border-left: 4px solid #28a745;
+}
+
+.order-list-admin td {
+  color: #343a40;
+}
+
+.order-list-admin td:last-child {
+  font-size: 0.9em;
+  color: #6c757d;
+}
